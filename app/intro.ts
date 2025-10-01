@@ -50,3 +50,20 @@ function duplicar<T>(valor: T) {
 }
 const numeroDuplicado = duplicar(5);
 const textoDuplicado = duplicar('Hola');
+
+interface Persona {
+    nombre: string;
+    edad: number;
+dirección:{
+        calle:string;
+        numero:number;
+}}
+
+    const persona: Persona = {
+        nombre: 'Ana',
+        edad: 30,
+        dirección:{
+            calle:'Calle Falsa',
+            numero:123
+        }
+    };

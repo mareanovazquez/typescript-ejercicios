@@ -39,5 +39,13 @@ function duplicar(valor) {
 }
 const numeroDuplicado = duplicar(5);
 const textoDuplicado = duplicar('Hola');
+const persona = {
+    nombre: 'Ana',
+    edad: 30,
+    dirección: {
+        calle: 'Calle Falsa',
+        numero: 123
+    }
+};
 export {};
 //# sourceMappingURL=intro.js.map

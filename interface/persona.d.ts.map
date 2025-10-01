@@ -1,0 +1,1 @@
+{"version":3,"file":"persona.d.ts","sourceRoot":"","sources":["persona.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,OAAO;IACpB,MAAM,EAAE,MAAM,CAAC;IACf,IAAI,EAAE,MAAM,CAAC;IACjB,SAAS,EAAC,SAAS,CAAA;CACX;AAER,UAAU,SAAS;IACf,KAAK,EAAC,MAAM,CAAC;IACb,MAAM,EAAC,MAAM,CAAC;CACjB"}
